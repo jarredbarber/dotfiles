@@ -1,4 +1,5 @@
 {
+  "agentic.nvim": { "branch": "main", "commit": "4750d6ce4298b3018dd67f975a1457afbeeaa09f" },
   "catppuccin": { "branch": "main", "commit": "ce8d176faa4643e026e597ae3c31db59b63cef09" },
   "lazy.nvim": { "branch": "main", "commit": "306a05526ada86a7b30af95c5cc81ffba93fef97" },
   "lualine.nvim": { "branch": "master", "commit": "47f91c416daef12db467145e16bed5bbfe00add8" },
