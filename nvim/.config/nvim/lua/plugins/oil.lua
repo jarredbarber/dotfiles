@@ -5,6 +5,13 @@ return {
     dependencies = { "nvim-tree/nvim-web-devicons" },
     keys = {
       { "-", "<cmd>Oil<cr>", desc = "Open parent directory" },
+      {
+        "<leader>e",
+        function()
+          require("oil").toggle_float()
+        end,
+        desc = "File Explorer (Oil)",
+      },
     },
     lazy = false,
     opts = {
